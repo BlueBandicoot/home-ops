@@ -26,7 +26,7 @@ spec:
           app:
             image:
               repository: donetick/donetick
-              tag: v0.1.79@sha256:a1cc21dd5a37acb5009009f13e5d2529153049361afb0a1cd94bde312382d36a
+              tag: v1.1.92@sha256:60a78add5ac79b0a286f914b3963a7f7ebe8bbf16f98dda92f4a3349d3c291d3
             env:
               - name: DT_ENV
                 value: selfhosted
